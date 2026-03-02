@@ -1,0 +1,18 @@
+[package]
+name = "jesseq-zkp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jesseq-primitives = { path = "../primitives" }
+jesseq-network = { path = "../network" }
+jesseq-vole = { path = "../vole" }
+blake3 = { workspace = true }
+rand = { workspace = true }
+
+[[bench]]
+name = "zkp_gates"
+harness = false
+
+[dev-dependencies]
+criterion = { workspace = true }

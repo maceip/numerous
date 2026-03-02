@@ -1,0 +1,16 @@
+[package]
+name = "jesseq-vole"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jesseq-primitives = { path = "../primitives" }
+jesseq-network = { path = "../network" }
+rand = { workspace = true }
+
+[[bench]]
+name = "vole_extend"
+harness = false
+
+[dev-dependencies]
+criterion = { workspace = true }

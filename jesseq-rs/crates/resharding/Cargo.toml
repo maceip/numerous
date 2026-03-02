@@ -1,0 +1,17 @@
+[package]
+name = "jesseq-resharding"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jesseq-primitives = { path = "../primitives" }
+jesseq-zkp = { path = "../zkp" }
+rand = { workspace = true }
+blake3 = { workspace = true }
+
+[[bench]]
+name = "resharding"
+harness = false
+
+[dev-dependencies]
+criterion = { workspace = true }
