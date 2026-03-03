@@ -1,0 +1,16 @@
+[package]
+name = "jesseq-primitives"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aes = { workspace = true }
+rand = { workspace = true }
+bytemuck = { workspace = true }
+
+[[bench]]
+name = "field_ops"
+harness = false
+
+[dev-dependencies]
+criterion = { workspace = true }
