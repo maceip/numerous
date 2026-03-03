@@ -5,6 +5,7 @@ members = [
     "crates/vole",
     "crates/zkp",
     "crates/resharding",
+    "crates/jesse_llss",
 ]
 resolver = "2"
 

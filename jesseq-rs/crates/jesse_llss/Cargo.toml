@@ -1,0 +1,20 @@
+[package]
+name = "jesse-llss"
+version = "0.1.0"
+edition = "2021"
+description = "LLSS-MPC integration: leveled linear secret sharing with JesseQ ZK engine for dynamic MPC cluster management"
+
+[dependencies]
+jesseq-primitives = { path = "../primitives" }
+jesseq-network = { path = "../network" }
+jesseq-vole = { path = "../vole" }
+jesseq-zkp = { path = "../zkp" }
+jesseq-resharding = { path = "../resharding" }
+tokio = { workspace = true }
+blake3 = { workspace = true }
+rand = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
